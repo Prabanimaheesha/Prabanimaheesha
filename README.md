@@ -127,9 +127,6 @@ Optional: Once you have public repositories to pin, you can also use dynamic rep
   <img src="https://streak-stats.demolab.com?user=Prabanimaheesha&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
 </p>
 
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Prabanimaheesha&theme=tokyo-night&hide_border=true&area=true" width="95%" alt="Contribution Activity Graph" />
-</p>
 
 ---
 
