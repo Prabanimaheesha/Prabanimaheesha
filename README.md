@@ -65,38 +65,38 @@ Welcome to my GitHub profile! I'm **Maheesha Dissanayake**, a Computer Science s
 
 ## 🚀 Featured Projects
 
-<!-- Replace the sample rows below with your actual repositories and descriptions -->
+<!-- Verify each repository slug, description, and tech stack tags below -->
 
 <table>
   <tr>
     <td width="50%" valign="top">
-      <h3>📌 <a href="https://github.com/Prabanimaheesha">Project One</a></h3>
-      <p>A brief description of what this project does, the problem it solves, and what you built.</p>
+      <h3>📌 <a href="https://github.com/Prabanimaheesha/LIMATA">LIMATA</a></h3>
+      <p><em>Add a 1–2 line summary describing what LIMATA does and your role in building it.</em></p>
       <p>
-        <code>React</code> • <code>Node.js</code> • <code>MongoDB</code>
+        <code>Tech Stack</code> • <a href="https://github.com/Prabanimaheesha/LIMATA">View Repo →</a>
       </p>
     </td>
     <td width="50%" valign="top">
-      <h3>📌 <a href="https://github.com/Prabanimaheesha">Project Two</a></h3>
-      <p>A brief description of your second featured project, key features, or coursework highlight.</p>
+      <h3>📌 <a href="https://github.com/Prabanimaheesha/fraudX">FraudX</a></h3>
+      <p><em>Add a 1–2 line summary describing FraudX's features and the problem it solves.</em></p>
       <p>
-        <code>Python</code> • <code>SQL</code> • <code>REST API</code>
+        <code>Tech Stack</code> • <a href="https://github.com/Prabanimaheesha/fraudX">View Repo →</a>
       </p>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <h3>📌 <a href="https://github.com/Prabanimaheesha">Project Three</a></h3>
-      <p>A brief description of an app, CLI tool, or experiment you're proud of building.</p>
+      <h3>📌 <a href="https://github.com/Prabanimaheesha/bordim-house-management">Bordim House Management</a></h3>
+      <p><em>Add a 1–2 line summary describing the boarding house management system and its key modules.</em></p>
       <p>
-        <code>Java</code> • <code>MySQL</code>
+        <code>Tech Stack</code> • <a href="https://github.com/Prabanimaheesha/bordim-house-management">View Repo →</a>
       </p>
     </td>
     <td width="50%" valign="top">
-      <h3>📌 <a href="https://github.com/Prabanimaheesha">Project Four</a></h3>
-      <p>A brief description of an ongoing learning project or open-source contribution.</p>
+      <h3>📂 <a href="https://github.com/Prabanimaheesha?tab=repositories">More Projects</a></h3>
+      <p>Explore my other repositories, coursework builds, and UI design experiments on GitHub.</p>
       <p>
-        <code>TypeScript</code> • <code>Tailwind CSS</code>
+        <a href="https://github.com/Prabanimaheesha?tab=repositories">Browse All Repositories →</a>
       </p>
     </td>
   </tr>
